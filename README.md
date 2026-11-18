@@ -957,7 +957,6 @@ Ollama (`Modelfile`, `Modelfile.gguf`, `passo-seguro-lora-q4_K_M.gguf`).
 - Relatório: [`docs/relatorio.md`](docs/relatorio.md)
 - API no ar: https://assistente-production-307b.up.railway.app (seção 6.1)
 - Modelo (GGUF Q4_K_M): [release `modelo-v2`](https://github.com/Passo-Seguro/passo-seguro-genai/releases/tag/modelo-v2) (a v1 fica no release `modelo-v1`)
-- Vídeo: _link (pode ser o do pitch)_
 
 ### Repositórios do projeto
 - Principal: [passo-seguro](https://github.com/Passo-Seguro/passo-seguro)
